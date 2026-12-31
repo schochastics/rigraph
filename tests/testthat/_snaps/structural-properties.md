@@ -183,7 +183,7 @@
       degree(g)
     Condition
       Warning:
-      Relying on the default `mode = "all"` of `degree()` for a directed graph was deprecated in igraph 3.0.0.
+      Relying on the default `mode = "all"` of `degree()` for a directed graph was deprecated in igraph.dev 3.0.0.
       i The default will change to `mode = "out"` in a future version.
       i Pass `mode = "all"` to keep the current behavior.
     Output
