@@ -191,14 +191,14 @@
       . <- make_tree(7)
     Condition
       Warning:
-      Relying on the default `mode = "out"` of `make_tree()` was deprecated in igraph 3.0.0.
+      Relying on the default `mode = "out"` of `make_tree()` was deprecated in igraph.dev 3.0.0.
       i The default will change to `mode = "undirected"` in a future version.
       i Pass `mode = "out"` to keep the current behavior.
     Code
       . <- make_graph(c(1, 2))
     Condition
       Warning:
-      Relying on the default `directed = TRUE` of `make_graph()` was deprecated in igraph 3.0.0.
+      Relying on the default `directed = TRUE` of `make_graph()` was deprecated in igraph.dev 3.0.0.
       i The default will change to `directed = FALSE` in a future version.
       i Pass `directed = TRUE` to keep the current behavior.
 
